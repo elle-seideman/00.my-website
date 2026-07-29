@@ -1,5 +1,12 @@
 [
   {
+    "objectID": "whitepapers.html",
+    "href": "whitepapers.html",
+    "title": "White Papers",
+    "section": "",
+    "text": "coming soon\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "00.my-website",
@@ -12,5 +19,19 @@
     "title": "About",
     "section": "",
     "text": "About this site"
+  },
+  {
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
+    "section": "",
+    "text": "coming soon\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "portfolio.html",
+    "href": "portfolio.html",
+    "title": "Portfolio",
+    "section": "",
+    "text": "coming soon\n\n\n\n\n\n\n\n\nNo matching items"
   }
 ]
