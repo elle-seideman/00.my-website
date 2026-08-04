@@ -4,7 +4,14 @@
     "href": "whitepapers.html",
     "title": "White Papers",
     "section": "",
-    "text": "coming soon\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "coming soon\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStop Picturing The Matrix: What an AI ‘Agent’ Actually Is\n\n\nA practitioner’s breakdown of algorithms, models, and agents — and why the difference actually matters for your AI roadmap.\n\n\n\n\n\n\n\n\nAug 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nYou Don’t Need Every AI Tool — You Need the Right One\n\n\nA high-level framework for matching enterprise AI use cases to the right layer: algorithm, model, or agent.\n\n\n\n\n\n\n\n\nAug 4, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/posts/posts/posts/anatomy-of-ai-agents.html",
+    "href": "posts/posts/posts/posts/anatomy-of-ai-agents.html",
+    "title": "Stop Picturing The Matrix: What an AI ‘Agent’ Actually Is",
+    "section": "",
+    "text": "Say the word “agent” in a room full of executives and watch what happens. Half the room pictures something like ChatGPT with extra steps. The other half pictures something closer to Skynet — a system quietly making its own decisions, somewhere between impressive and unsettling. Neither picture is right, and the gap between them isn’t harmless. It’s exactly the kind of confusion that stalls AI roadmaps before they start, because you can’t plan an implementation around a technology nobody in the room agrees on the definition of."
   },
   {
     "objectID": "index.html",
@@ -53,13 +60,20 @@
     "href": "blog.html",
     "title": "Blog",
     "section": "",
-    "text": "coming soon\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "coming soon\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStop Picturing The Matrix: What an AI ‘Agent’ Actually Is\n\n\nA practitioner’s breakdown of algorithms, models, and agents — and why the difference actually matters for your AI roadmap.\n\n\n\n\n\n\n\n\nAug 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nYou Don’t Need Every AI Tool — You Need the Right One\n\n\nA high-level framework for matching enterprise AI use cases to the right layer: algorithm, model, or agent.\n\n\n\n\n\n\n\n\nAug 4, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "portfolio.html",
     "href": "portfolio.html",
     "title": "Portfolio",
     "section": "",
-    "text": "coming soon\n\n\n\n\n\n\n\n\nNo matching items"
+    "text": "coming soon\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nStop Picturing The Matrix: What an AI ‘Agent’ Actually Is\n\n\nA practitioner’s breakdown of algorithms, models, and agents — and why the difference actually matters for your AI roadmap.\n\n\n\n\n\n\n\n\nAug 4, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nYou Don’t Need Every AI Tool — You Need the Right One\n\n\nA high-level framework for matching enterprise AI use cases to the right layer: algorithm, model, or agent.\n\n\n\n\n\n\n\n\nAug 4, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/posts/posts/posts/posts/ai-roadmap-use-cases.html",
+    "href": "posts/posts/posts/posts/posts/ai-roadmap-use-cases.html",
+    "title": "You Don’t Need Every AI Tool — You Need the Right One",
+    "section": "",
+    "text": "Every enterprise AI conversation starts the same way: someone says “we need AI,” and everyone in the room nods, and nobody has actually agreed on what that means. Do they need a model that can draft a report? An algorithm that flags anomalies in a dataset? Or a full agent that can plan, execute, and check its own work across a multi-step process? These aren’t interchangeable, and picking the wrong one is how organizations end up with expensive tools solving the wrong problem. Before you can build an AI roadmap, you need a way to sort what you actually need from what just sounds impressive."
   }
 ]
