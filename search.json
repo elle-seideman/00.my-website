@@ -9,7 +9,7 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Hot Practical Insights & Neural Knowledge | Data science & ML | Elle Seideman",
+    "title": "Hot Practical Insights & Neural Knowledge. Data science & ML by Elle Seideman",
     "section": "",
     "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   },
@@ -18,7 +18,35 @@
     "href": "about.html",
     "title": "About",
     "section": "",
-    "text": "About this site"
+    "text": "Somewhere between economics, mathematics, and sound waves, I landed on the question I actually care about: could we get closer to a theory of everything through audio? Physics, quantum theory, the outer edges of human understanding — I think sound is an underrated key to some of it, and building toward a model that can meaningfully engage with those questions is, unapologetically, my long-term goal.\nThis site is where I document that pursuit — the ideas, the experiments, the detours — alongside the client-facing AI work that pays the bills and, honestly, sharpens the same skills."
+  },
+  {
+    "objectID": "about.html#what-im-actually-trying-to-solve",
+    "href": "about.html#what-im-actually-trying-to-solve",
+    "title": "About",
+    "section": "",
+    "text": "Somewhere between economics, mathematics, and sound waves, I landed on the question I actually care about: could we get closer to a theory of everything through audio? Physics, quantum theory, the outer edges of human understanding — I think sound is an underrated key to some of it, and building toward a model that can meaningfully engage with those questions is, unapologetically, my long-term goal.\nThis site is where I document that pursuit — the ideas, the experiments, the detours — alongside the client-facing AI work that pays the bills and, honestly, sharpens the same skills."
+  },
+  {
+    "objectID": "about.html#what-i-do",
+    "href": "about.html#what-i-do",
+    "title": "About",
+    "section": "What I do",
+    "text": "What I do\nI’m a Senior Manager AI Consultant, working primarily with government agencies and large enterprise clients on AI implementation and risk management. My job isn’t to hand clients whatever AI tool is trending — it’s to actually investigate their infrastructure, their business processes, and their stated goals, find the gap between what they say they want and what actually moves their KPIs, and build a roadmap that closes it.\nRight now I’m deep in agentic engineering, working with Google’s Antigravity, with a specific focus I care a lot about: harness optimization — building multi-agent systems that actually do the job they’re built for without burning through tokens for the sake of it. My goal is to become the go-to person on that problem."
+  },
+  {
+    "objectID": "about.html#how-i-got-here",
+    "href": "about.html#how-i-got-here",
+    "title": "About",
+    "section": "How I got here",
+    "text": "How I got here\nI have a degree in economics with a focus in mathematics — that’s genuinely where my love of pattern recognition started, long before “data science” was the term for it. I taught myself to code in high school and kept teaching myself machine learning because the math pulled me in. I’ll be upfront: I’m not the best coder in the room. But I am consistently the person who sees the pattern first, and that’s turned out to matter more.\nConsulting wasn’t the plan — it’s what was available when I relocated to the U.S., and it turned into an unexpected way to lead and manage AI projects for major organizations, sometimes as the prime, sometimes as a contractor under larger firms in the space. A little over a year in at the senior level now, and it’s given me a front-row seat to how large, complex organizations actually adopt (or fail to adopt) AI."
+  },
+  {
+    "objectID": "about.html#where-this-is-going",
+    "href": "about.html#where-this-is-going",
+    "title": "About",
+    "section": "Where this is going",
+    "text": "Where this is going\nBeyond the client work, I’m genuinely obsessed with what AI can mean for human advancement — healthcare, autonomy, space, the edges of physics. This site is where that shows up: my learning, my half-formed theories, the projects I’m building, and eventually, hopefully, real progress toward audio-based ML work and the bigger question underneath all of it.\nFollow along if you’re into any of that."
   },
   {
     "objectID": "blog.html",
