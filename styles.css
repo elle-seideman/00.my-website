@@ -1,1 +1,41 @@
-/* css styles */
+.navbar {
+  background-color: #D4537E !important;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #FBEAF0 !important;
+}
+
+.btn-hotpink {
+  background-color: #D4537E;
+  border-color: #D4537E;
+  color: #ffffff !important;
+  border-radius: 6px;
+  padding: 10px 18px;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-hotpink:hover {
+  background-color: #993556;
+  border-color: #993556;
+  color: #ffffff !important;
+}
+
+.pink-highlight {
+  color: #D4537E;
+}
+
+.featured-box {
+  background-color: #FBEAF0;
+  border-top: 0.5px solid #e5e5e5;
+  padding: 20px 24px;
+  border-radius: 8px;
+  margin-top: 24px;
+}/* css styles */
